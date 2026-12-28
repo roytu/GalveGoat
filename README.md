@@ -54,6 +54,8 @@ You can figure it out I believe in you ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
 
 Control the relay with your ESP32, attach the output side of your relay to your beefy power supply and resistors. If the relay shuts closed, it will send several watts of power through the resistors, setting them on fire.
 
+<img width="816" height="614" alt="image" src="../main/assets/images/finished_circuit.jpg" />
+
 <img width="168" height="491" alt="image" src="../main/assets/images/resistor_burning.jpg" />
 
 # Code
