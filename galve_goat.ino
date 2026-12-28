@@ -60,7 +60,7 @@ bool hasGoatBurned() {
 
 void setup() {
   pinMode(RELAY_PIN, OUTPUT);
-  //setupWifi();
+  setupWifi();
 }
 
 void goatLoop() {
