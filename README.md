@@ -15,7 +15,7 @@ In 1969, it burned down again. Ever since then, there's been an escalating arms 
 
 It is 2026 now, and Internet-of-Things is all the rage. I built an IoT Galve Goat that connects to the internet, and if the real goat burns down, it will burn itself down, too.
 
-![Our goat, comrade](assets/images/straw_06.jpg)
+<img width="512" height="680" alt="image" src="../main/assets/images/straw_06.jpg" />
 
 Here's how you can build one!
 
@@ -40,11 +40,11 @@ Here's how you can build one!
 
 Bend and cut the aluminum wire to make the armature. Good luck!
 
-<img width="553" height="444" alt="image" src="../assets/images/goat_frame_03.jpg" />
+<img width="553" height="444" alt="image" src="../main/assets/images/goat_frame_03.jpg" />
 
 Then you want to make bundles of hay wrapped in your ribbon.
 
-<img width="732" height="1296" alt="image" src="../assets/images/straw_assembly.jpg" />
+<img width="549" height="972" alt="image" src="../main/assets/images/straw_assembly.jpg" />
 
 Stuff them into your armature. You are done with the goat!
 
@@ -54,7 +54,7 @@ You can figure it out I believe in you ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
 
 Control the relay with your ESP32, attach the output side of your relay to your beefy power supply and resistors. If the relay shuts closed, it will send several watts of power through the resistors, setting them on fire.
 
-![It burns](assets/images/resistor_burning.jpg)
+<img width="168" height="491" alt="image" src="../main/assets/images/resistor_burning.jpg" />
 
 # Code
 
