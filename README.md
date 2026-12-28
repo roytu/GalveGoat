@@ -72,6 +72,10 @@ Yaaaaay
 
 Thanks to the following for goat images:
 
+Winter goat photo
+
 > By Tony Nordin; cropped by Beyond My Ken (talk) 17:34, 9 December 2016 (UTC) - Own work, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/Special:Redirect/page/53925282
 
-https://swedishmadeeasy.com/the-burning-gavle-goat/
+Burning goat photo
+
+> Photo: Mathias Forslöf / Aftonbladet, https://www.aftonbladet.se/nyheter/a/ddnGvj/han-trodde-att-bockbranning-var-en-tradition
