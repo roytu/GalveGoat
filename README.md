@@ -1,6 +1,8 @@
 > [!CAUTION]
 > **If you build this you will burn your house down.**
 
+<img width="614" height="816" src="../main/assets/images/finished_02.jpg" />
+
 # Gälve Goat
 
 In 1966, the town of Gävle, Sweden, built a giant Yule goat made of straw.
